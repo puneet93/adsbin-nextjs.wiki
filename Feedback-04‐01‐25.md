@@ -60,7 +60,7 @@ app/
     page.tsx
 ```
 
-For all the common files we simply use a `_common` folder. We could also use an alias for this folder.
+For all the common files we simply use a `_common` folder. (PS: We can also use an alias for this folder to make importing easier)
 Example:
 
 ```bash
