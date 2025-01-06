@@ -2,7 +2,7 @@
 
 There are still some issues:
 
-- If components are only used in one route the should be in the components folder of that route. Now they seem to be shared but a component like `NameMedia.tsx' is only used in the media route. Same goes for example `BrochureForm.tsx` is used only in the brochure route. Why not have a separate folder for these components in the route folder `brochure/components/BrochureForm.tsx`?
+- If components are only used in one route the should be in the components folder of that route. Now they seem to be shared but a component like `NameMedia.tsx` is only used in the media route. Same goes for example `BrochureForm.tsx` is used only in the brochure route. Why not have a separate folder for these components in the route folder `brochure/components/BrochureForm.tsx`?
 
 - Still some components seem to be having some Capitalization issues. For example, `fileDetailIte Scms.tsx` should be `FileDetailItems.tsx`.
 
