@@ -56,4 +56,4 @@ This should also involve changing the classes in the codebase to use the new col
 - Same goes for a ad preview on the campaign page to show the user what the ad will look like on the unit. Could you add an example of this on the campaign page? I will add a image reference in the Figma file.
 - I included a small table section under the selected location on the campaign page. Could you add this table to the campaign page? I will add a image reference in the Figma file.
 
-With these changes I will be happy with the end-result. Some minor tweaks and additions and we should be done.
+Getting close. Keep up the good work
