@@ -3,7 +3,7 @@ These a mostly changes that need to happen to the design of the dashboard. Some 
 
 1.  Dashboard
 
-    In the dashboard page there is a statistics column. Sam rather want this colomn to be the **top most column** and stretch the full width of the page. This is to make the statistics more prominent.
+    In the dashboard page there is a statistics column. Sam rather want this colomn to be the **top most column** and stretch the full width of the page. This is to make the statistics more prominent. There will be in another form. See below for more details.
 
 1.  Media Details Screen
 
