@@ -76,6 +76,7 @@ Extract static text from all screens in the Next.js application and implement in
 - Ensure that the `translations.json` files are structured properly and follow a consistent naming convention.
 - Prefix keys with route name 
 - All caps because it's a constant and for clarity.
+- Please make a general or common `translations.json` file for the sidebar and the top menu
 
 ```json
 {
